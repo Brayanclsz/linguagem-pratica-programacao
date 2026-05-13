@@ -1,0 +1,14 @@
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\bin\Debug\net8.0\meu_primeiro_projeto.exe
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\bin\Debug\net8.0\meu_primeiro_projeto.deps.json
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\bin\Debug\net8.0\meu_primeiro_projeto.runtimeconfig.json
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\bin\Debug\net8.0\meu_primeiro_projeto.dll
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\bin\Debug\net8.0\meu_primeiro_projeto.pdb
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\meu_primeiro_projeto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\meu_primeiro_projeto.AssemblyInfoInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\meu_primeiro_projeto.AssemblyInfo.cs
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\meu_primeiro_projeto.csproj.CoreCompileInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\meu_primeiro_projeto.dll
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\refint\meu_primeiro_projeto.dll
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\meu_primeiro_projeto.pdb
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\meu_primeiro_projeto.genruntimeconfig.cache
+C:\Users\10607.115\Documents\Curso 06_05\DOTNET\meu_primeiro_projeto\obj\Debug\net8.0\ref\meu_primeiro_projeto.dll

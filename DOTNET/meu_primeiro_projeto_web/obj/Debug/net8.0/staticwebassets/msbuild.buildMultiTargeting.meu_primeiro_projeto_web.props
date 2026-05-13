@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\meu_primeiro_projeto_web.props" />
+</Project>

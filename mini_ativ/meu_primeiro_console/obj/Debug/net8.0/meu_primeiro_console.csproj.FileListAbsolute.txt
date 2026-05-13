@@ -1,0 +1,14 @@
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\bin\Debug\net8.0\meu_primeiro_console.exe
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\bin\Debug\net8.0\meu_primeiro_console.deps.json
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\bin\Debug\net8.0\meu_primeiro_console.runtimeconfig.json
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\bin\Debug\net8.0\meu_primeiro_console.dll
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\bin\Debug\net8.0\meu_primeiro_console.pdb
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\meu_primeiro_console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\meu_primeiro_console.AssemblyInfoInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\meu_primeiro_console.AssemblyInfo.cs
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\meu_primeiro_console.csproj.CoreCompileInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\meu_primeiro_console.dll
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\refint\meu_primeiro_console.dll
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\meu_primeiro_console.pdb
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\meu_primeiro_console.genruntimeconfig.cache
+C:\Users\10607.115\Documents\Curso 06_05\mini_ativ\meu_primeiro_console\obj\Debug\net8.0\ref\meu_primeiro_console.dll
