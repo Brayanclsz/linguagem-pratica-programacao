@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj": {}
+    "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj": {}
   },
   "projects": {
-    "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj": {
+    "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj",
+        "projectUniqueName": "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj",
         "projectName": "Login",
-        "projectPath": "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj",
+        "projectPath": "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\Login.csproj",
         "packagesPath": "C:\\Users\\10607.115\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\obj\\",
+        "outputPath": "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\Login\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\10607.115\\AppData\\Roaming\\NuGet\\NuGet.Config"

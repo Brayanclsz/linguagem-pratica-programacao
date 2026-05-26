@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj": {}
+    "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj": {}
   },
   "projects": {
-    "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj": {
+    "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj",
+        "projectUniqueName": "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj",
         "projectName": "ParImpar",
-        "projectPath": "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj",
+        "projectPath": "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\ParImpar.csproj",
         "packagesPath": "C:\\Users\\10607.115\\.nuget\\packages\\",
-        "outputPath": "c:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\obj\\",
+        "outputPath": "C:\\Users\\10607.115\\Documents\\Curso 06_05\\OperadoresPá\\ParImpar\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\10607.115\\AppData\\Roaming\\NuGet\\NuGet.Config"

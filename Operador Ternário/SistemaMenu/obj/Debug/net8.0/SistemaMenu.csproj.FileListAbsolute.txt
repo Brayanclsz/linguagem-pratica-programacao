@@ -1,0 +1,15 @@
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\bin\Debug\net8.0\SistemaMenu.exe
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\bin\Debug\net8.0\SistemaMenu.deps.json
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\bin\Debug\net8.0\SistemaMenu.runtimeconfig.json
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\bin\Debug\net8.0\SistemaMenu.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\bin\Debug\net8.0\SistemaMenu.pdb
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.AssemblyInfoInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.AssemblyInfo.cs
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.csproj.CoreCompileInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.sourcelink.json
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\refint\SistemaMenu.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.pdb
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\SistemaMenu.genruntimeconfig.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\SistemaMenu\obj\Debug\net8.0\ref\SistemaMenu.dll

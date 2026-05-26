@@ -1,11 +1,29 @@
 ﻿// See https://aka.ms/new-console-template for more information
-using System.Globalization;
-using System.Reflection.Metadata.Ecma335;
 
-
-Console.WriteLine("Digite o primeiro número: ");
+while (true)
+{
+    Console.WriteLine("Digite o primeiro número: ");
+    if (double.TryParse(Console.ReadLine(), out double resultado) || Console.ReadLine() == null)
+    {
+        break;
+    }
+    Console.WriteLine("Sua resposta é inválida! ");
+    
+}
 double num1 = double.Parse(Console.ReadLine());
-Console.WriteLine("Digite o segundo número: ");
+
+//Console.WriteLine("Digite o segundo número: ");
+//double num2 = double.Parse(Console.ReadLine());
+while (true)
+{
+    Console.WriteLine("Digite o segundo número: ");
+    if (double.TryParse(Console.ReadLine(), out double resultado) || Console.ReadLine() == null)
+    {
+        break;
+    }
+    Console.WriteLine("Sua resposta é inválida! ");
+    
+}
 double num2 = double.Parse(Console.ReadLine());
 
 

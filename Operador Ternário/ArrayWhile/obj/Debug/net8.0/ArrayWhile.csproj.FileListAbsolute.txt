@@ -1,0 +1,15 @@
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\bin\Debug\net8.0\ArrayWhile.exe
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\bin\Debug\net8.0\ArrayWhile.deps.json
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\bin\Debug\net8.0\ArrayWhile.runtimeconfig.json
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\bin\Debug\net8.0\ArrayWhile.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\bin\Debug\net8.0\ArrayWhile.pdb
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.AssemblyInfoInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.AssemblyInfo.cs
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.csproj.CoreCompileInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\refint\ArrayWhile.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.pdb
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.genruntimeconfig.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ref\ArrayWhile.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\ArrayWhile\obj\Debug\net8.0\ArrayWhile.sourcelink.json

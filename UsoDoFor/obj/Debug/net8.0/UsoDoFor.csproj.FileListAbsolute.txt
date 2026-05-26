@@ -1,0 +1,15 @@
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\bin\Debug\net8.0\UsoDoFor.exe
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\bin\Debug\net8.0\UsoDoFor.deps.json
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\bin\Debug\net8.0\UsoDoFor.runtimeconfig.json
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\bin\Debug\net8.0\UsoDoFor.dll
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\bin\Debug\net8.0\UsoDoFor.pdb
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.AssemblyInfoInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.AssemblyInfo.cs
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.csproj.CoreCompileInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.sourcelink.json
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.dll
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\refint\UsoDoFor.dll
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.pdb
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\UsoDoFor.genruntimeconfig.cache
+C:\Users\10607.115\Documents\Curso 06_05\UsoDoFor\obj\Debug\net8.0\ref\UsoDoFor.dll

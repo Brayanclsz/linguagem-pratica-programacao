@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("contole_test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f5652b153f1a3a22664444e2a709da3103ee9caa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a3f42d13efd5f0ab053fa62c85cdb02afa21ccb")]
 [assembly: System.Reflection.AssemblyProductAttribute("contole_test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("contole_test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

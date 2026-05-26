@@ -1,0 +1,15 @@
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\bin\Debug\net8.0\MetodosC#.exe
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\bin\Debug\net8.0\MetodosC#.deps.json
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\bin\Debug\net8.0\MetodosC#.runtimeconfig.json
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\bin\Debug\net8.0\MetodosC#.dll
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\bin\Debug\net8.0\MetodosC#.pdb
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.AssemblyInfoInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.AssemblyInfo.cs
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.csproj.CoreCompileInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.sourcelink.json
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.dll
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\refint\MetodosC#.dll
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.pdb
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\MetodosC#.genruntimeconfig.cache
+C:\Users\10607.115\Documents\Curso 06_05\MetodosC#\obj\Debug\net8.0\ref\MetodosC#.dll

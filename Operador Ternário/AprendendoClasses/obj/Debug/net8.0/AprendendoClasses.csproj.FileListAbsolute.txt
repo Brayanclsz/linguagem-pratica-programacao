@@ -1,0 +1,15 @@
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\bin\Debug\net8.0\AprendendoClasses.exe
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\bin\Debug\net8.0\AprendendoClasses.deps.json
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\bin\Debug\net8.0\AprendendoClasses.runtimeconfig.json
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\bin\Debug\net8.0\AprendendoClasses.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\bin\Debug\net8.0\AprendendoClasses.pdb
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.AssemblyInfoInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.AssemblyInfo.cs
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.csproj.CoreCompileInputs.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\refint\AprendendoClasses.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.pdb
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.genruntimeconfig.cache
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\ref\AprendendoClasses.dll
+C:\Users\10607.115\Documents\Curso 06_05\Operador Ternário\AprendendoClasses\obj\Debug\net8.0\AprendendoClasses.sourcelink.json
